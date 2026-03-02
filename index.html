@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>THE UNREAL WORLD | ANDREI TATER</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #ff0000;
+            font-family: "Impact", sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .matrix-border {
+            border: 5px solid #333;
+            padding: 20px;
+            background: linear-gradient(180deg, #111 0%, #000 100%);
+            display: inline-block;
+        }
+        h1 { font-size: 4rem; text-transform: uppercase; letter-spacing: 5px; }
+        .buy-button {
+            background-color: #ffd700;
+            color: #000;
+            padding: 20px 40px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+        }
+        /* FLAG{Hidden in plain sight using CSS visibility} */
+        .secret-hint {
+            color: #000; /* Same as background, invisible until highlighted */
+            font-size: 0.8rem;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="matrix-border">
+        <h1>THE UNREAL WORLD</h1>
+        <p>ESCAPE THE VEGETABLE-BASED SIMULATION.</p>
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Andrei" alt="Andrei Tater" width="200">
+        <h2>I AM ANDREI TATER.</h2>
+        <p>Do you want to own 47 imaginary Supercars? <br>
+           Do you want to drink sparkling water while yelling at clouds?</p>
+        
+        <div style="margin: 30px;">
+            <input type="text" placeholder="Your Email (for spam)">
+            <input type="password" placeholder="Password (I'll keep it safe, trust me)">
+            
+            <input type="hidden" name="admin_flag" value="FLAG{h1dd3n_1npu7_n00b}">
+            
+            <br><br>
+            <button class="buy-button">JOIN THE BRO-NET (£44.99/mo)</button>
+        </div>
+
+        <p class="secret-hint">Highlight this text to find a clue: FLAG{css_invisible_ink}</p>
+    </div>
+
+    </body>
+</html>
